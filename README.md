@@ -17,7 +17,7 @@
 ---
 ## Demo
 
-![Sketch collaboration demo](./Sketch%20collaboration%20demo%20-%20pop-ups.gif)
+<p align="center"><img src="./Sketch%20collaboration%20demo%20-%20pop-ups.gif" alt="Sketch collaboration demo"></p>
 
 
 ## Table of Contents
